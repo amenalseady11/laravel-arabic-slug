@@ -1,0 +1,58 @@
+{
+    "name": "amenalseady11/laravel-arabic-slug",
+    "description": "Arabic-friendly slugs for Laravel: keeps Arabic letters readable in URLs (or transliterates them), removes diacritics, and gives Eloquent models unique slugs automatically.",
+    "keywords": [
+        "laravel",
+        "slug",
+        "sluggable",
+        "arabic",
+        "seo",
+        "eloquent",
+        "url"
+    ],
+    "homepage": "https://github.com/amenalseady11/laravel-arabic-slug",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ameen Naji",
+            "homepage": "https://github.com/amenalseady11",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ameen\\ArabicSlug\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Ameen\\ArabicSlug\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ameen\\ArabicSlug\\ArabicSlugServiceProvider"
+            ],
+            "aliases": {
+                "ArabicSlug": "Ameen\\ArabicSlug\\Facades\\ArabicSlug"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
