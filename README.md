@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/amenalseady11/laravel-arabic-slug/actions/workflows/tests.yml/badge.svg)](https://github.com/amenalseady11/laravel-arabic-slug/actions/workflows/tests.yml)
 ![PHP](https://img.shields.io/badge/PHP-8.2%2B-777bb4)
-![Laravel](https://img.shields.io/badge/Laravel-11%20%7C%2012%20%7C%2013-ff2d20)
+![Laravel](https://img.shields.io/badge/Laravel-12%20%7C%2013-ff2d20)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Readable Arabic slugs for Laravel, and unique slugs for your Eloquent models.
